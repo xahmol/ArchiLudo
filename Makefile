@@ -402,7 +402,7 @@ export-sprites:
 import-sprites:
 	python3 assets/import_edited_sprites.py
 
-test: $(TEST_BINS)
+check test: $(TEST_BINS)
 	@for t in $(TEST_BINS); do echo "=== $$t ==="; ./$$t || exit 1; done
 
 build/test_game_logic: tests/test_game_logic.c src/game_logic.c include/game_logic.h | build
